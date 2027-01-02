@@ -17,7 +17,7 @@ resource "aws_elasticache_replication_group" "flociElasticCache" {
   description          = "Floci Elastic Cache Replication Group"
   engine               = "valkey"
   node_type            = "cache.t4g.micro"
-  num_cache_clusters   = 1
+  num_cache_clusters   = 3
   parameter_group_name = "default.valkey8"
   port                 = 6379
 }
